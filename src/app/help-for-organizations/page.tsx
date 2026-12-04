@@ -110,38 +110,47 @@ export default function HelpForOrganizationsPage() {
           </div>
 
           {/* Creating a Culture of Legacy & Potential Return on Investment */}
-          <div className="bg-gradient-to-br from-brand-navy to-brand-slate text-white rounded-3xl p-8 sm:p-12 relative overflow-hidden shadow-2xl">
-            <div className="max-w-3xl space-y-6">
-              <div className="inline-flex items-center space-x-2 bg-brand-orange text-white px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
-                <Award className="w-4 h-4 mr-1" />
-                <span>70% of families do not have a will</span>
+          <div className="bg-gradient-to-br from-brand-navy to-brand-slate text-white rounded-3xl p-8 sm:p-10 lg:p-12 relative overflow-hidden shadow-2xl">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div className="lg:col-span-6 space-y-5">
+                <div className="inline-flex items-center space-x-2 bg-brand-orange text-white px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
+                  <Award className="w-4 h-4 mr-1" />
+                  <span>70% of families do not have a will</span>
+                </div>
+
+                <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight">
+                  Creating a Culture of Legacy
+                </h2>
+
+                <p className="text-slate-200 text-sm sm:text-base leading-relaxed">
+                  Some legacy gifts are small, and others are quite significant. But it has never been about the size of the gift. It is about helping families take care of the people they love while also understanding the opportunities they have to support the organizations that have made a difference in their lives.
+                </p>
+                <p className="text-slate-200 text-sm sm:text-base leading-relaxed">
+                  Many of your supporters already have a desire to leave a lasting legacy to your organization. They simply have not taken the steps to put those wishes in writing. That is where SFC Estate Coaching can assist.
+                </p>
               </div>
 
-              <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight">
-                Creating a Culture of Legacy
-              </h2>
-
-              <p className="text-slate-200 text-sm sm:text-base leading-relaxed">
-                Some legacy gifts are small, and others are quite significant. But it has never been about the size of the gift. It is about helping families take care of the people they love while also understanding the opportunities they have to support the organizations that have made a difference in their lives.
-              </p>
-              <p className="text-slate-200 text-sm sm:text-base leading-relaxed">
-                Many of your supporters already have a desire to leave a lasting legacy to your organization. They simply have not taken the steps to put those wishes in writing. That is where SFC Estate Coaching can assist.
-              </p>
-
-              <div className="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/20 space-y-3">
-                <h3 className="text-lg font-bold text-brand-orange flex items-center space-x-2">
-                  <TrendingUp className="w-5 h-5" />
-                  <span>The Potential Return on Your Investment</span>
-                </h3>
-                <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
-                  One of the greatest benefits of partnering with SFC Estate Coaching is the potential to create lasting financial resources for your organization without adding staff or interfering with your current fundraising efforts.
-                </p>
-                <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
-                  Our experience has demonstrated that organizations can see 20 times their investment in documented future estate gift intentions, with some experiencing 50 times their investment or more.
-                </p>
-                <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
-                  The beauty of our program is that everyone benefits. Families receive the guidance they need to complete their estate plans, and your organization has the opportunity to receive meaningful gifts for generations to come.
-                </p>
+              <div className="lg:col-span-6">
+                <div className="bg-white/10 backdrop-blur-md rounded-2xl p-6 sm:p-8 border border-white/20 space-y-4">
+                  <div className="flex items-center justify-between gap-4 border-b border-white/15 pb-3">
+                    <h3 className="text-lg font-bold text-brand-orange flex items-center space-x-2">
+                      <TrendingUp className="w-5 h-5 flex-shrink-0" />
+                      <span>The Potential Return on Your Investment</span>
+                    </h3>
+                    <span className="text-xs font-extrabold bg-brand-orange/20 text-brand-orange border border-brand-orange/40 px-2.5 py-1 rounded-full whitespace-nowrap">
+                      20x - 50x+ Impact
+                    </span>
+                  </div>
+                  <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                    One of the greatest benefits of partnering with SFC Estate Coaching is the potential to create lasting financial resources for your organization without adding staff or interfering with your current fundraising efforts.
+                  </p>
+                  <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                    Our experience has demonstrated that organizations can see 20 times their investment in documented future estate gift intentions, with some experiencing 50 times their investment or more.
+                  </p>
+                  <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                    The beauty of our program is that everyone benefits. Families receive the guidance they need to complete their estate plans, and your organization has the opportunity to receive meaningful gifts for generations to come.
+                  </p>
+                </div>
               </div>
             </div>
           </div>

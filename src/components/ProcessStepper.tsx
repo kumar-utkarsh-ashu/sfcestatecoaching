@@ -70,28 +70,32 @@ export const ProcessStepper: React.FC<ProcessStepperProps> = ({
           <TriangularMotif size="md" variant="coral" direction="right" />
         </div>
 
-        {/* Horizontal Step Buttons */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2 mb-8">
+        {/* Horizontal Step Buttons - Zero Truncation */}
+        <div className={`grid gap-2.5 mb-8 ${
+          activeType === "individuals"
+            ? "grid-cols-1 sm:grid-cols-2"
+            : "grid-cols-2 sm:grid-cols-4 lg:grid-cols-7"
+        }`}>
           {steps.map((step, idx) => {
             const isSelected = idx === activeStepIndex;
             return (
               <button
                 key={step.step}
                 onClick={() => setActiveStepIndex(idx)}
-                className={`flex flex-col items-center justify-center p-3 rounded-xl border text-center transition-all ${
+                className={`flex flex-col items-center justify-start p-3 rounded-xl border text-center transition-all min-h-[82px] ${
                   isSelected
-                    ? "bg-brand-navy text-white border-brand-navy shadow-md scale-102"
+                    ? "bg-brand-navy text-white border-brand-navy shadow-md"
                     : "bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100"
                 }`}
               >
                 <span
-                  className={`w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold mb-1 ${
+                  className={`w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold mb-1.5 flex-shrink-0 ${
                     isSelected ? "bg-brand-orange text-white" : "bg-slate-200 text-slate-700"
                   }`}
                 >
                   {step.step}
                 </span>
-                <span className="text-[11px] font-semibold truncate w-full">
+                <span className="text-[11px] font-semibold leading-tight text-center">
                   {step.title}
                 </span>
               </button>
@@ -99,15 +103,20 @@ export const ProcessStepper: React.FC<ProcessStepperProps> = ({
           })}
         </div>
 
-        {/* Selected Step Display Card */}
+        {/* Selected Step Display Card - Full-Width Balanced Layout */}
         <div className="bg-gradient-to-br from-slate-50 to-white rounded-xl p-6 sm:p-8 border border-slate-200 shadow-sm relative">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center space-x-2 bg-brand-orange/10 text-brand-orange px-3 py-1 rounded-full text-xs font-bold mb-3">
-              <span>Phase {currentStep.step} of {steps.length}</span>
-              <span>-</span>
-              <span>{currentStep.title}</span>
+          <div className="w-full">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div className="inline-flex items-center space-x-2 bg-brand-orange/10 text-brand-orange px-3 py-1 rounded-full text-xs font-bold">
+                <span>Phase {currentStep.step} of {steps.length}</span>
+                <span>-</span>
+                <span>{currentStep.title}</span>
+              </div>
+              <span className="text-xs font-semibold text-slate-400">
+                {activeType === "individuals" ? "Individual & Family Coaching" : "7-Step Institutional Model"}
+              </span>
             </div>
-            <h4 className="text-xl font-bold text-brand-navy mb-3">
+            <h4 className="text-xl font-bold text-brand-navy mb-2.5">
               {currentStep.subtitle}
             </h4>
             <p className="text-slate-700 text-base leading-relaxed mb-6">

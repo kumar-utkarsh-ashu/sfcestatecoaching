@@ -285,3 +285,24 @@ Status: Completed and Verified
 - Task 4: Update `src/app/help-for-individuals/page.tsx` and `src/app/help-for-organizations/page.tsx`.
 - Task 5: Update `src/app/about-sfc-estate/page.tsx` and `src/app/team/page.tsx`.
 - Task 6: Verify `npm run build` passes with zero errors and zero typographic dashes.
+
+---
+
+## Version 1.4.1 - UI/UX Layout & Spacing Polish (Navbar, About, Organizations, Stepper)
+
+Date: 2026-12-04
+Status: Completed and Verified (16/16 Static Routes Built)
+
+### 1. Issues Identified from Deployed Screenshots
+1. `Navbar.tsx`: Desktop nav items (`For Individuals or Families`, `For Non-Profit Organizations`, etc.) wrapped onto 2 lines with uneven spacing.
+2. `about-sfc-estate/page.tsx`: Empty vertical void under Craig's photo in the left column alongside the 11-paragraph `Founder's Welcome`, plus loose gap under `Hello!`.
+3. `help-for-organizations/page.tsx`: Artificial `max-w-3xl` inside `Creating a Culture of Legacy` left ~30% empty space on the right.
+4. `ProcessStepper.tsx`: 7-step tab labels truncated with `...` and `max-w-3xl` left empty right-side space inside the phase detail card.
+
+### 2. Execution Plan
+- Task 1: Log `Version 1.4.1` in `README.md`.
+- Task 2: Fix `src/components/Navbar.tsx` (single-line `whitespace-nowrap`, balanced padding/container).
+- Task 3: Fix `src/app/about-sfc-estate/page.tsx` (sticky left column + Founder Quick Facts card + tighter `Hello!` spacing).
+- Task 4: Fix `src/app/help-for-organizations/page.tsx` (2-column balanced grid in `Creating a Culture of Legacy`).
+- Task 5: Fix `src/components/ProcessStepper.tsx` (non-truncated 7-step labels + full-width phase card).
+- Task 6: Run `npm run build`, verify zero errors/dashes, and sync `KRUTKARSHOFFICE` + `~/.gemini` + Graphify + memory.

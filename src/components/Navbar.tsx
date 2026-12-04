@@ -55,8 +55,8 @@ export const Navbar: React.FC = () => {
         </div>
 
         {/* Main Navigation Bar */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-8">
-          <div className="flex items-center justify-between h-20 sm:h-22">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-between gap-4 h-20">
             {/* Logo Only (Clean alignment as requested) */}
             <Link href="/" className="flex items-center py-2 flex-shrink-0" aria-label="SFC Estate Coaching Home">
               <div className="relative h-14 sm:h-16 w-16 sm:w-20">
@@ -71,15 +71,15 @@ export const Navbar: React.FC = () => {
               </div>
             </Link>
 
-            {/* Desktop Navigation Links */}
-            <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2">
+            {/* Desktop Navigation Links - Single-Line Balanced Layout */}
+            <nav className="hidden lg:flex items-center justify-center gap-0.5 xl:gap-1.5 min-w-0">
               {NAVIGATION_ITEMS.map((item) => {
                 const isActive = pathname === item.href;
                 return (
                   <Link
                     key={item.href}
                     href={item.href}
-                    className={`px-3 py-2 rounded-md text-sm font-medium transition-colors ${
+                    className={`whitespace-nowrap px-2 xl:px-2.5 py-2 rounded-lg text-[13px] xl:text-sm font-medium transition-colors ${
                       isActive
                         ? "text-brand-orange bg-brand-orange/10 font-bold"
                         : "text-slate-700 hover:text-brand-navy hover:bg-slate-100"
@@ -92,10 +92,10 @@ export const Navbar: React.FC = () => {
             </nav>
 
             {/* Desktop CTA Button */}
-            <div className="hidden lg:flex items-center space-x-3 flex-shrink-0">
+            <div className="hidden lg:flex items-center flex-shrink-0">
               <button
                 onClick={() => setBookingModalOpen(true)}
-                className="inline-flex items-center justify-center px-4 py-2.5 rounded-lg text-sm font-bold text-white bg-brand-orange hover:bg-brand-orange-hover shadow-md hover:shadow-lg transition-all active:scale-95"
+                className="whitespace-nowrap inline-flex items-center justify-center px-4 py-2.5 rounded-lg text-sm font-bold text-white bg-brand-orange hover:bg-brand-orange-hover shadow-md hover:shadow-lg transition-all active:scale-95"
               >
                 <Calendar className="w-4 h-4 mr-2" />
                 Schedule Now
