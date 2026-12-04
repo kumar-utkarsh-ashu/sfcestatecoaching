@@ -30,13 +30,13 @@ export default function HelpForIndividualsPage() {
         <div className="max-w-5xl mx-auto relative z-10">
           <div className="inline-flex items-center space-x-2 bg-brand-orange/20 text-brand-orange px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4 border border-brand-orange/30">
             <User className="w-3.5 h-3.5" />
-            <span>Donor & Individual Guidance</span>
+            <span>For Individuals or Families</span>
           </div>
           <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4">
-            Estate Planning to Help Individuals
+            Estate Planning for Individuals or Families
           </h1>
           <p className="text-base sm:text-lg text-slate-200 max-w-3xl leading-relaxed mb-8">
-            We walk you through the completion of a personalized estate plan. We have the knowledge to guide you through all the questions that you will need to answer regarding your estate and we stick with you until the complete process is finished.
+            At SFC Estate Coaching, we walk alongside you through the entire estate planning process. We help you understand your options, guide you through the important decisions, and assist you in creating an estate plan that is right for you and your family. And we stay with you every step of the way, from our first conversation until your estate plan is completed.
           </p>
 
           <div className="flex flex-wrap items-center gap-4">
@@ -71,7 +71,10 @@ export default function HelpForIndividualsPage() {
                 What is Estate Planning?
               </h2>
               <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                Estate Planning is simply writing down answers to important decisions regarding end-of-life issues. It normally includes preparing a will and covers what happens to your estate, gift planning, guardianship desires if you are currently a parent or guardian of minors, and other important decisions. When you are done, you will have all the information together for the decisions you have made in one place ready to be finalized by a lawyer into legally binding documents.
+                Estate planning is really about making important decisions today to take care of the people you love tomorrow. It involves deciding who will receive your assets, who will make financial and healthcare decisions on your behalf if you are unable to, who will care for your minor children, and whether you would like to leave a gift to the organizations that are important to you.
+              </p>
+              <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
+                We help you work through each of these decisions and gather all the necessary information in one place. Once you are comfortable with the decisions you have made, your estate plan is ready for an attorney to prepare and finalize your legally binding documents.
               </p>
             </div>
             <div className="md:col-span-5">
@@ -97,7 +100,7 @@ export default function HelpForIndividualsPage() {
               How Does the Estate Planning Process Work?
             </h2>
             <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
-              Every donor will go through a two-step process to become attorney ready. You will still want to meet with an attorney to finalize your will and estate plan (and we can recommend one for you too).
+              Every donor will go through a two-step process to become attorney ready. You will still want to meet with an attorney to finalize your estate plan (and we can share suggestions of qualified attorneys for you).
             </p>
             <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
               We have two appointments with you that will be approximately 60-90 minutes in length. It is important to note that each meeting will be completely confidential. We will also make any necessary follow up phone calls or emails to ensure you are ready for each step of the way.
@@ -140,14 +143,14 @@ export default function HelpForIndividualsPage() {
                   <span>Educational Approach</span>
                 </div>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  We are big on educating you on your will, trust and estate plans...at least as much as you want to learn. We were founded by a career educator and his passion to teach carries on throughout the organization. What this means is we will spend the time with you to help you understand your options, you will never be asked to just "trust us." Instead you will understand every aspect of estate planning you would like to know about.
+                  We are big on educating you on your estate plan...at least as much as you want to learn. We were founded by a career educator and his passion to teach carries on throughout the organization. What this means is we will spend the time with you to assist you in understanding your options, you will never be asked to just "trust us." Instead you will understand every aspect of estate planning you would like to know about.
                 </p>
               </div>
             </div>
 
             <div className="bg-amber-50 border border-amber-200 rounded-xl p-5 text-xs text-amber-900 leading-relaxed">
               <span className="font-bold block mb-1">Unlocking Surprising Giving Potential:</span>
-              Your potential to give far beyond most imagination. There have been many people we have helped plan their estate whom thought they were worth "nothing," yet found out they had over $500,000 to pass on after they die. You have many options to ensure your money goes to the people and organizations you care about instead of the government...but only if you plan and put everything in place. Ensure you leave a legacy instead of paying taxes on the money you earned twice. You usually save time and attorney costs because the documentation is all ready to drop into a formalized will.
+              Your potential to give goes far beyond most imagination. There have been many people we have assisted in planning their estate who thought they were worth "nothing," yet found out they had over $500,000 to pass on after they die. You have many options to ensure your money goes to the people and organizations you care about instead of taxes to the government...but only if you plan and put everything in place. Ensure you leave a legacy instead of paying taxes on the money you earned twice. You usually save time and attorney costs because the documentation is all ready to drop into a formalized estate plan.
             </div>
           </div>
 
@@ -166,7 +169,7 @@ export default function HelpForIndividualsPage() {
               Why Work with SFC Estate Coaching for Estate Planning?
             </h2>
             <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
-              We walk you through completion of a personalized estate plan and legacy gift planning. We have the knowledge to guide you through all the questions that you will need to answer regarding your estate and we stick with you until the complete process is finished.
+              We walk alongside you as you create a personalized estate plan that takes care of your family and reflects what is important to you. We help you understand your options, guide you through the decisions you need to make, and explore opportunities to leave a lasting legacy to the organizations you care about. We are with you every step of the way, from our first conversation until your estate plan is completed.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-2">
@@ -174,7 +177,7 @@ export default function HelpForIndividualsPage() {
                 <span className="text-brand-orange font-bold text-xs uppercase block mb-1">Benefit 1</span>
                 <h3 className="font-bold text-brand-navy text-sm mb-2">The Service is Free for Donors</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  We get paid by sponsoring agencies (normally the nonprofit or church who told you about this opportunity).
+                  We get paid by sponsoring agencies (normally the non-profit organization who told you about this opportunity).
                 </p>
               </div>
 
@@ -198,7 +201,7 @@ export default function HelpForIndividualsPage() {
                 <span className="text-brand-orange font-bold text-xs uppercase block mb-1">Benefit 4</span>
                 <h3 className="font-bold text-brand-navy text-sm mb-2">Complete Confidentiality</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  No one will find out anything we discuss without your permission, including the sponsoring agency.
+                  Everything we discuss with you is confidential. Your personal and financial information will not be shared with anyone, including the sponsoring organization, without your permission.
                 </p>
               </div>
             </div>

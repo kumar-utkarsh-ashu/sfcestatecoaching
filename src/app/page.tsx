@@ -46,7 +46,7 @@ export default function HomePage() {
               <span className="text-brand-orange">One Family at a Time</span>
             </h1>
             <p className="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl mx-auto mb-8">
-              Empowering non-profit organizations to secure planned gifts while guiding individuals and families through a pressure-free, attorney-ready estate coaching experience.
+              Empowering non-profit organizations by educating their donors on charitable options while guiding individuals and families through a pressure-free, attorney-ready coaching experience.
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-4">
@@ -78,16 +78,16 @@ export default function HomePage() {
                 <TriangularMotif size="sm" variant="coral" direction="right" />
               </div>
               <h2 className="text-2xl font-bold text-brand-navy mb-3">
-                Estate Coaching for Organizations
+                For Non-Profit Organizations
               </h2>
               <p className="text-sm text-slate-600 leading-relaxed mb-6">
-                We partner with non-profits and churches to offer personalized estate coaching as a free gift to their supporters, helping educate donors on charitable gift planning with our 20x investment return guarantee.
+                We partner with nonprofit organizations to offer personalized estate coaching as a complimentary gift to their supporters, educating donors on charitable gift planning without pressure or obligation.
               </p>
               <Link
                 href="/help-for-organizations"
                 className="inline-flex items-center justify-center w-full px-5 py-3 rounded-xl font-bold text-sm text-white bg-brand-navy hover:bg-brand-slate transition-colors"
               >
-                <span>How We Help Organizations</span>
+                <span>How We Assist Organizations</span>
                 <ArrowRight className="w-4 h-4 ml-2" />
               </Link>
             </div>
@@ -102,16 +102,16 @@ export default function HomePage() {
                 <TriangularMotif size="sm" variant="orange" direction="right" />
               </div>
               <h2 className="text-2xl font-bold text-brand-navy mb-3">
-                Estate Planning for Individuals
+                For Individuals or Families
               </h2>
               <p className="text-sm text-slate-600 leading-relaxed mb-6">
-                We walk you through a two-step confidential coaching process to answer vital questions regarding your estate, ensure your loved ones are protected, and become completely attorney ready at zero cost to you.
+                We walk alongside you through a two-step confidential coaching process to answer vital questions regarding your estate, ensure your loved ones are protected, and assist you in creating an estate plan at zero cost to you.
               </p>
               <Link
                 href="/help-for-individuals"
                 className="inline-flex items-center justify-center w-full px-5 py-3 rounded-xl font-bold text-sm text-white bg-brand-orange hover:bg-brand-orange-hover transition-colors"
               >
-                <span>How We Help People</span>
+                <span>How We Assist Families</span>
                 <ArrowRight className="w-4 h-4 ml-2" />
               </Link>
             </div>
@@ -138,7 +138,7 @@ export default function HomePage() {
             <h3 className="text-sm font-bold text-slate-200 mt-1 uppercase tracking-wider">
               Organizations Helped
             </h3>
-            <p className="text-xs text-slate-400 mt-1">Non-profits, schools & churches</p>
+            <p className="text-xs text-slate-400 mt-1">Non-profits, schools &amp; foundations</p>
           </div>
           <div className="pt-4 sm:pt-0">
             <div className="text-3xl sm:text-4xl font-extrabold text-emerald-400 font-mono">
@@ -222,7 +222,7 @@ export default function HomePage() {
                   2. To the Causes You Care About
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Your church, alma mater, charity, or non-profit ministries that made a profound difference in your lifetime.
+                  Your alma mater, charity, or non-profit organizations that made a profound difference in your lifetime.
                 </p>
               </div>
 
@@ -248,10 +248,10 @@ export default function HomePage() {
             </h3>
             <div className="space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed">
               <p>
-                Most people in the United States do not have a current will. Even though many love to help people and organizations they care about while alive, it is left to chance where the money will go after they die. Setting up a will ensures their legacy gifts go to the right places...to the people and organizations they care about. What greater gift can you give the faithful supporters of your organization than to help them ensure their legacy goes toward what they were passionate about while alive?
+                Most people in the United States do not have a current estate plan. Even though many love to support people and organizations they care about while alive, it is left to chance where the money will go after they die. Setting up an estate plan ensures their legacy gifts go to the right places...to the people and organizations they care about. What greater gift can you give the faithful supporters of your organization than to assist them in ensuring their legacy goes toward what they were passionate about while alive?
               </p>
               <p>
-                Yet, having a will is more than just about ensuring a legacy past down to the next generation. With a will, a family can focus more on healing after losing a loved one rather than worrying about who gets what...a will can be one of the most loving things you can do for a family. We work with organizations to help people they are connected with to safely ensure their legacy gifts go where they want them to go.
+                Yet, having an estate plan is more than just about ensuring a legacy passed down to the next generation. With an estate plan, a family can focus more on healing after losing a loved one rather than worrying about who gets what...an estate plan can be one of the most loving things you can do for a family. We work with organizations to assist people they are connected with to safely ensure their legacy gifts go where they want them to go.
               </p>
             </div>
           </div>
@@ -332,7 +332,7 @@ export default function HomePage() {
                   Because You Care About People Who Need Help
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Direct tangible support to vulnerable individuals and communities through dedicated trusts or gifts.
+                  Direct tangible support to vulnerable individuals and communities through dedicated estate plans or gifts.
                 </p>
               </div>
             </div>

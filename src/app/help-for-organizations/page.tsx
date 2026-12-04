@@ -28,13 +28,16 @@ export default function HelpForOrganizationsPage() {
         <div className="max-w-5xl mx-auto relative z-10">
           <div className="inline-flex items-center space-x-2 bg-brand-orange/20 text-brand-orange px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4 border border-brand-orange/30">
             <Building2 className="w-3.5 h-3.5" />
-            <span>Non-Profit Foundation & Ministry Solutions</span>
+            <span>For Non-Profit Organizations</span>
           </div>
           <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4">
-            Estate Planning to Help Organizations
+            Estate Planning that Partners with Non-Profits
           </h1>
-          <p className="text-base sm:text-lg text-slate-200 max-w-3xl leading-relaxed mb-8">
-            We partner with organizations as a gift to their supporters by assisting them in creating an estate plan that is of no cost to the donors. We are truly a gift to your supporters because the process is simple and we stick with them until the complete process is finished.
+          <p className="text-base sm:text-lg text-slate-200 max-w-3xl leading-relaxed mb-4">
+            We partner with nonprofit organizations to provide a meaningful gift to their supporters - complimentary estate coaching. We make the estate planning process simple, help families understand their options, and guide them through the important decisions they need to make. Best of all, we stay with them from the very first conversation until their estate plan is completed.
+          </p>
+          <p className="text-sm sm:text-base text-slate-200 max-w-3xl leading-relaxed mb-8">
+            It is a wonderful way for your organization to give back to the people who have so generously supported you.
           </p>
 
           <div className="flex flex-wrap items-center gap-4">
@@ -71,10 +74,6 @@ export default function HelpForOrganizationsPage() {
               <p className="text-slate-700 text-sm leading-relaxed mb-4">
                 In a typical non-profit, about 80% of current supporters desire to leave a legacy to the non-profit. Yet only about 10% actually do. That is a massive 70% gap between donor intentions and finalized legal outcomes.
               </p>
-              <div className="p-4 bg-white rounded-xl border border-slate-200 text-xs text-slate-600">
-                <span className="font-bold text-brand-navy block mb-1">Average Planned Gift Impact:</span>
-                Every donor who completes the estate planning process gives on average about $80,000 to non-profits!
-              </div>
             </div>
 
             <div className="bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200">
@@ -88,7 +87,7 @@ export default function HelpForOrganizationsPage() {
               <ul className="space-y-2.5 text-xs sm:text-sm text-slate-700">
                 <li className="flex items-start space-x-2">
                   <span className="w-1.5 h-1.5 rounded-full bg-brand-orange mt-2 flex-shrink-0" />
-                  <span>Most people simply do not have a current will.</span>
+                  <span>70% of families do not have a will.</span>
                 </li>
                 <li className="flex items-start space-x-2">
                   <span className="w-1.5 h-1.5 rounded-full bg-brand-orange mt-2 flex-shrink-0" />
@@ -110,29 +109,38 @@ export default function HelpForOrganizationsPage() {
             </div>
           </div>
 
-          {/* Gift Planning for Estates & The Solution with 20x Guarantee */}
+          {/* Creating a Culture of Legacy & Potential Return on Investment */}
           <div className="bg-gradient-to-br from-brand-navy to-brand-slate text-white rounded-3xl p-8 sm:p-12 relative overflow-hidden shadow-2xl">
             <div className="max-w-3xl space-y-6">
               <div className="inline-flex items-center space-x-2 bg-brand-orange text-white px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
                 <Award className="w-4 h-4 mr-1" />
-                <span>Our Exclusive Commitment</span>
+                <span>70% of families do not have a will</span>
               </div>
 
               <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight">
-                Gift Planning for Estates & The Solution
+                Creating a Culture of Legacy
               </h2>
 
               <p className="text-slate-200 text-sm sm:text-base leading-relaxed">
-                Sometimes the gifts are small, sometimes the gifts are large, but it is not about the dollar figure, it is about the opportunity to help people leave the legacy to you that they already desire to give but have not put down on paper.
+                Some legacy gifts are small, and others are quite significant. But it has never been about the size of the gift. It is about helping families take care of the people they love while also understanding the opportunities they have to support the organizations that have made a difference in their lives.
+              </p>
+              <p className="text-slate-200 text-sm sm:text-base leading-relaxed">
+                Many of your supporters already have a desire to leave a lasting legacy to your organization. They simply have not taken the steps to put those wishes in writing. That is where SFC Estate Coaching can assist.
               </p>
 
               <div className="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/20 space-y-3">
                 <h3 className="text-lg font-bold text-brand-orange flex items-center space-x-2">
                   <TrendingUp className="w-5 h-5" />
-                  <span>The 20 Times Investment Return Guarantee</span>
+                  <span>The Potential Return on Your Investment</span>
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
-                  We are so sure estate planning works, we guarantee you will get at least 20 times your investment promised back to you from the estates we plan for you. (Honestly this is an easy guarantee for us since usually 50 times or more of your investment is usually promised in the estate plans.) Ask us about more details regarding our guarantee.
+                  One of the greatest benefits of partnering with SFC Estate Coaching is the potential to create lasting financial resources for your organization without adding staff or interfering with your current fundraising efforts.
+                </p>
+                <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                  Our experience has demonstrated that organizations can see 20 times their investment in documented future estate gift intentions, with some experiencing 50 times their investment or more.
+                </p>
+                <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                  The beauty of our program is that everyone benefits. Families receive the guidance they need to complete their estate plans, and your organization has the opportunity to receive meaningful gifts for generations to come.
                 </p>
               </div>
             </div>
@@ -220,7 +228,7 @@ export default function HelpForOrganizationsPage() {
           <div className="bg-brand-navy text-white rounded-2xl p-8 sm:p-10 text-center space-y-6">
             <h2 className="text-2xl sm:text-3xl font-extrabold">Partner with SFC Estate Coaching</h2>
             <p className="text-sm text-slate-200 max-w-xl mx-auto">
-              Empower your faithful supporters and secure your foundation's future with our guaranteed estate coaching partnership.
+              Empower your faithful supporters and secure your foundation's future with our trusted estate coaching partnership.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4">
               <Link

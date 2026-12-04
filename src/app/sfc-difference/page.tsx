@@ -31,7 +31,7 @@ export default function SFCDifferencePage() {
             How SFC Estate Planning is Unique versus Other Gift Planners
           </h1>
           <p className="text-base sm:text-lg text-slate-200 max-w-3xl leading-relaxed mb-8">
-            We have no hidden agenda. We like to help people and non-profits out and we have found walking people through their estate plans a very rewarding job.
+            Our purpose is simple - to serve individuals, families, and nonprofit organizations. We have no hidden agenda, and the decisions you make are always yours.
           </p>
 
           <div className="flex flex-wrap items-center gap-4">

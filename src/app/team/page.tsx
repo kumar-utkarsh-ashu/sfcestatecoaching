@@ -53,11 +53,11 @@ export default function TeamPage() {
             <div className="md:col-span-5 space-y-4">
               <div className="relative w-full h-96 rounded-2xl overflow-hidden shadow-xl border border-slate-200">
                 <Image
-                  src="/assets/craig_profile.jpg"
+                  src="/assets/craig_mellendorf_new.jpg"
                   alt="Craig Mellendorf of SFC Estate Coaching"
                   fill
                   sizes="(max-width: 768px) 100vw, 400px"
-                  className="object-cover"
+                  className="object-cover object-top"
                 />
               </div>
 
@@ -88,25 +88,72 @@ export default function TeamPage() {
                   Craig Mellendorf
                 </h2>
                 <p className="text-sm font-semibold text-brand-slate mt-1">
-                  Founder &amp; Chief Executive Officer
+                  Founder &amp; Chief Executive Officer | Certified Gift Planning Professional | Christian Gift Planner
                 </p>
               </div>
 
               <div className="prose prose-slate max-w-none text-sm sm:text-base text-slate-700 leading-relaxed space-y-4">
+                <h3 className="text-lg font-bold text-brand-navy">
+                  A Lifetime of Educating, Coaching &amp; Serving Others
+                </h3>
                 <p>
-                  Craig is the CEO of SFC Estate Coaching. He graduated from Concordia College, Seward NE in 1981 with an Elementary Education Teaching Degree. Taught six years (81-87) at Word of Life Lutheran School in St. Louis MO. 7th Grade Home Room Teacher, Athletic Director, Coach.
+                  Craig's journey to founding SFC Estate Coaching began long before he entered the world of estate planning. Throughout his professional life, his passion has been helping others through education, coaching, and encouragement.
                 </p>
                 <p>
-                  Taught four years (87-91) at Concordia University. Primarily Elementary and Middle School Classes. Assistant Basketball Coach. Director of Student Activities.
+                  Craig graduated from Concordia College in Seward, Nebraska, in 1981 with a degree in Elementary Education. He spent the next 28 years in Christian education, serving in a variety of teaching, coaching, and leadership positions.
+                </p>
+                <ul className="list-disc pl-5 space-y-2 text-sm text-slate-700">
+                  <li>
+                    <strong>Word of Life Lutheran School, St. Louis, Missouri (1981-1987):</strong> Seventh-grade teacher, athletic director, and coach.
+                  </li>
+                  <li>
+                    <strong>Concordia University (1987-1991):</strong> Instructor in elementary and middle school education, assistant basketball coach, and director of student activities.
+                  </li>
+                  <li>
+                    <strong>Martin Luther High School (1991-2009):</strong> Taught 18 different subjects across six departments, served as Business and Technology Education Department Chair, directed student activities, and coached boys' basketball, girls' basketball, and girls' tennis.
+                  </li>
+                </ul>
+                <p>
+                  Following his career in education, Craig continued his passion for coaching by becoming a professional health coach, lifestyle and weight management coach, and personal trainer at the Wisconsin Athletic Club. He also shared his knowledge through appearances on TMJ4's Ask the Expert television segment.
+                </p>
+
+                <h3 className="text-lg font-bold text-brand-navy pt-2">
+                  The Beginning of a New Chapter
+                </h3>
+                <p>
+                  In January 2013, Craig entered the world of estate and charitable gift planning as a Gift Planning Counselor with Gift Planning Services in Eau Claire, Wisconsin.
                 </p>
                 <p>
-                  Taught 18 years (91-09) at Martin Luther H.S. 18 Subjects in Six Different Departments. Last three years Business/Tech Ed. Department Chair teaching almost exclusively Business and Computer-related classes. Head Coach Boys Basketball seven years. Head Coach Girls Basketball eight years. Head Coach Girls Tennis five years. Director of Student Activities three years. Was downsized due to Budget Cuts in 2009.
+                  It was during this time that he recognized two significant needs. Many individuals and families wanted to complete their estate plans but didn't know where to begin. At the same time, nonprofit organizations were looking for ways to create lasting financial resources to support their missions.
                 </p>
                 <p>
-                  Professional Health Coach/Lifestyle and Weight Management Coach/Personal Trainer Wisconsin Athletic Club &amp; TV Spot on TMJ4 "Ask the Expert".
+                  Craig believed there was a way to meet both needs while always putting families first.
                 </p>
                 <p className="font-semibold text-brand-navy bg-slate-50 p-4 rounded-xl border border-slate-200">
-                  Started as Gift Planning Counselor in January 2013 working with Gift Planning Services in Eau Claire, WI. Created SFC Estate Coaching in January 2015. Earned the title "Certified Gift Planning Professional" in January 2017 and Christian Gift Planner in May 2018.
+                  On January 1, 2015, he founded SFC Estate Coaching. He went on to earn his Certified Gift Planning Professional designation in January 2017 and his Christian Gift Planner designation in May 2018.
+                </p>
+
+                <h3 className="text-lg font-bold text-brand-navy pt-2">
+                  From a Simple Idea to a National Vision
+                </h3>
+                <p>
+                  What began as a desire to help families and nonprofit organizations has grown into a nationally expanding business. SFC Estate Coaching has had the privilege of serving more than 1,300 families and helping them identify over $200 million in future charitable gift intentions benefiting more than 600 nonprofit organizations.
+                </p>
+                <p>
+                  In 2026, SFC Estate Coaching entered an exciting new chapter by launching its national franchise program. Craig's vision is to bring the benefits of estate coaching to even more families and nonprofit organizations throughout the country by equipping and training others who share his passion for serving people.
+                </p>
+
+                <h3 className="text-lg font-bold text-brand-navy pt-2">
+                  Still a Teacher. Still a Coach.
+                </h3>
+                <p>
+                  Although Craig's career has taken him in several different directions, the foundation of what he does has never really changed. He is still a teacher. He is still a coach. And he still finds great joy in helping people accomplish things they may not have thought possible.
+                </p>
+                <p>
+                  Today, rather than coaching from the sidelines of a basketball court or teaching in a classroom, Craig walks alongside families as they make some of the most important decisions of their lives. His philosophy remains simple: Take care of your family first, understand your opportunities, and leave a legacy that reflects what is important to you.
+                </p>
+                <p>
+                  For Craig, SFC Estate Coaching is more than a business. It is an opportunity to serve others and make a lasting difference for generations to come.
                 </p>
               </div>
 

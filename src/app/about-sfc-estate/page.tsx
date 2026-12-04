@@ -59,15 +59,15 @@ export default function AboutSFCEstatePage() {
       <section className="py-16 px-4 sm:px-8 bg-white">
         <div className="max-w-5xl mx-auto space-y-16">
           {/* Hello! from Craig Mellendorf */}
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
             <div className="md:col-span-4">
               <div className="relative w-full h-80 rounded-2xl overflow-hidden shadow-xl border border-slate-200">
                 <Image
-                  src="/assets/craig_mellendorf.jpg"
+                  src="/assets/craig_mellendorf_new.jpg"
                   alt="Craig Mellendorf, Founder & CEO"
                   fill
                   sizes="(max-width: 768px) 100vw, 350px"
-                  className="object-cover"
+                  className="object-cover object-top"
                 />
               </div>
             </div>
@@ -81,25 +81,51 @@ export default function AboutSFCEstatePage() {
                 Hello!
               </h2>
               <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                My name is Craig Mellendorf, the Founder, CEO, and a Certified Gift Planning Professional with SFC Estate Coaching.
+                My name is Craig Mellendorf, Founder, CEO, and Certified Gift Planning Professional with SFC Estate Coaching.
               </p>
               <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                I started SFC Estate Coaching because I saw the need for individuals and families to clearly communicate their desire to help the causes important to them throughout their lifetime through their estate plan. At the same time, I saw the growing need nonprofits have for financial resources and support. Quite simply, we saw two needs that could be met with one service, SFC Estate Coaching.
+                When I founded SFC Estate Coaching in January of 2015, I saw two very important needs. Individuals and families needed someone to walk alongside them through the estate planning process, and nonprofit organizations needed a way to create lasting financial resources to support their missions. I believed we could meet both needs through one meaningful service.
               </p>
               <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                SFC Estate Coaching provides the important and meaningful service of helping non-profit organizations substantially increase their foundation or endowment funds. We are also focused and committed to providing high-quality service and customer satisfaction - we will do everything we can to meet your expectations. We are effective in part because we provide third-party interaction with potential donors, creating personalized opportunity for planned giving, and coaching them through the completion of their will or estate plan without feeling like they are pressed to give to one organization or another.
+                What started as a simple idea has grown into something much greater than I could have imagined. We have had the privilege of working with more than 1,300 families, helping them identify over $200 million in future charitable gift intentions benefiting more than 600 nonprofit organizations.
               </p>
+              <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
+                But as meaningful as those numbers are, it has always been about the families.
+              </p>
+              <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
+                I firmly believe that estate planning should be about taking care of the people you love first. Once that is accomplished, we help you understand the opportunities you have to leave a lasting legacy to the organizations that have made a difference in your life.
+              </p>
+              <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
+                We are not attorneys, financial advisors, or fundraisers. We are estate coaches. Our role is to educate, encourage, and walk alongside families as they make important decisions. We offer suggestions, not recommendations, and every decision remains theirs.
+              </p>
+              <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
+                Today, through our growing national franchise network, we are expanding our ability to serve individuals, families, churches, schools, universities, healthcare organizations, foundations, and other nonprofit organizations throughout the country.
+              </p>
+              <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
+                Although our business continues to grow, our commitment remains the same: to provide a personal, confidential, and meaningful experience for every family we have the privilege of serving.
+              </p>
+              <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
+                I truly enjoy what I do. There is something extremely rewarding about helping families accomplish something they may have been putting off for years, while also creating opportunities to make a difference in the lives of others for generations to come.
+              </p>
+              <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
+                Thank you for taking the time to learn more about SFC Estate Coaching. I look forward to the opportunity to serve you.
+              </p>
+              <div className="pt-2 text-sm text-brand-navy font-semibold">
+                <p>Blessings,</p>
+                <p className="font-bold">Craig Mellendorf</p>
+                <p className="text-xs text-slate-600">Founder &amp; CEO | SFC Estate Coaching</p>
+              </div>
             </div>
           </div>
 
-          {/* Mission and Core Values */}
+          {/* Our Guiding Compass: Mission, Core Values & Scripture */}
           <div className="bg-slate-50 rounded-2xl p-8 sm:p-12 border border-slate-200 space-y-8">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-brand-orange block mb-1">
-                Guiding Compass
+                Our Guiding Compass
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-brand-navy mb-4">
-                The SFC Estate Coaching Mission:
+                Our Mission
               </h2>
               <blockquote className="text-base sm:text-lg font-medium text-slate-800 italic border-l-4 border-brand-orange pl-4 bg-white p-4 rounded-r-xl border border-slate-200">
                 "{SITE_INFO.mission}"
@@ -108,19 +134,40 @@ export default function AboutSFCEstatePage() {
 
             <div>
               <h3 className="text-sm font-bold uppercase tracking-wider text-slate-600 mb-4">
-                SFC Estate Coaching Core Values:
+                Our Core Values - Everything we do at SFC Estate Coaching is built upon five core values:
               </h3>
-              <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
-                {SITE_INFO.coreValues.map((val) => (
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+                {[
+                  { name: "Honesty", desc: "Being truthful and transparent in everything we do." },
+                  { name: "Confidentiality", desc: "Respecting and protecting the personal information entrusted to us." },
+                  { name: "Empathy", desc: "Understanding that every family and every situation is different." },
+                  { name: "Integrity", desc: "Doing what is right, even when no one is watching." },
+                  { name: "Encouragement", desc: "Helping families move forward with confidence and peace of mind." }
+                ].map((val) => (
                   <div
-                    key={val}
-                    className="bg-white rounded-xl p-4 text-center border border-slate-200 shadow-sm"
+                    key={val.name}
+                    className="bg-white rounded-xl p-4 border border-slate-200 shadow-sm space-y-1.5"
                   >
-                    <CheckCircle2 className="w-5 h-5 text-brand-orange mx-auto mb-1" />
-                    <span className="text-xs font-bold text-slate-800">{val}</span>
+                    <div className="flex items-center space-x-2">
+                      <CheckCircle2 className="w-4 h-4 text-brand-orange flex-shrink-0" />
+                      <span className="text-xs font-bold text-brand-navy">{val.name}</span>
+                    </div>
+                    <p className="text-[11px] text-slate-600 leading-relaxed">{val.desc}</p>
                   </div>
                 ))}
               </div>
+            </div>
+
+            <div className="bg-white rounded-xl p-6 border border-slate-200 space-y-2">
+              <span className="text-xs font-bold uppercase tracking-wider text-brand-orange block">
+                Our Guiding Scripture
+              </span>
+              <blockquote className="text-base sm:text-lg font-bold text-brand-navy italic">
+                "To act justly and to love mercy and to walk humbly with your God." - Micah 6:8
+              </blockquote>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                This verse serves as a personal reminder to me of how we should conduct ourselves, how we should treat others, and how we should approach every opportunity we have to serve.
+              </p>
             </div>
           </div>
 

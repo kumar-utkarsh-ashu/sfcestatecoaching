@@ -26,7 +26,7 @@ export const SITE_INFO = {
   legalName: "SFC Estate Coaching LLC",
   tagline: "Creating Legacies One Family at a Time",
   mission:
-    "Creating lasting financial resources for Non-Profit organizations by Educating their Donors about Charitable opportunities and options within their Estate Plan.",
+    "Creating lasting financial resources for nonprofit organizations by assisting their families with estate planning and helping them understand the charitable options and opportunities available within their estate plans.",
   coreValues: [
     "Honesty",
     "Confidentiality",
@@ -41,16 +41,16 @@ export const SITE_INFO = {
   cityStateZip: "Thiensville WI 53092",
   bookingUrl: "https://letsmeet.io/sfcestatecoaching/estate-planningcoaching",
   stats: {
-    estatePlans: "500+",
-    organizationsHelped: "50+",
-    plannedGiftsMillion: "$100M+"
+    estatePlans: "1,700",
+    organizationsHelped: "650+",
+    plannedGiftsMillion: "$220M+"
   }
 };
 
 export const NAVIGATION_ITEMS: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "Help for Individuals", href: "/help-for-individuals" },
-  { label: "Help for Organizations", href: "/help-for-organizations" },
+  { label: "For Individuals or Families", href: "/help-for-individuals" },
+  { label: "For Non-Profit Organizations", href: "/help-for-organizations" },
   { label: "SFC Difference", href: "/sfc-difference" },
   { label: "About Us", href: "/about-sfc-estate" },
   { label: "Owner & CEO", href: "/team" },
@@ -60,8 +60,8 @@ export const NAVIGATION_ITEMS: NavItem[] = [
 
 export const FOOTER_QUICK_LINKS: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "Help for Individuals", href: "/help-for-individuals" },
-  { label: "Help for Organizations", href: "/help-for-organizations" },
+  { label: "For Individuals or Families", href: "/help-for-individuals" },
+  { label: "For Non-Profit Organizations", href: "/help-for-organizations" },
   { label: "SFC Difference", href: "/sfc-difference" },
   { label: "About SFC Estate Coaching", href: "/about-sfc-estate" },
   { label: "Owner & CEO", href: "/team" },
@@ -110,14 +110,14 @@ export const INSTITUTIONAL_PARTNER_STEPS: ProcessStep[] = [
     title: "Initial Consultation",
     subtitle: "Fit and Alignment",
     description:
-      "First, we come to you to discuss if Estate Planning is a good fit for you and your non-profit organization or church community."
+      "First, we come to you to discuss if Estate Planning is a good fit for you and your non-profit organization."
   },
   {
     step: 2,
     title: "Strategy & Plan Setup",
-    subtitle: "20x Investment Guarantee",
+    subtitle: "Lasting Financial Impact",
     description:
-      "Second, we setup a plan of how many estate plans we will do and during what time frame. We guarantee you will get at least 20 times your investment promised back to you from the estates we plan for you."
+      "Second, we set up a plan of how many estate plans we will complete and during what time frame. Our experience has demonstrated that organizations can see 20 times their investment in documented future estate gift intentions, with some experiencing 50 times or more."
   },
   {
     step: 3,
@@ -145,7 +145,7 @@ export const INSTITUTIONAL_PARTNER_STEPS: ProcessStep[] = [
     title: "Legal Codification",
     subtitle: "Attorney Ready",
     description:
-      "Sixth, the individuals or couples take their complete plan and codify it into a legally binding will or trust with their legal counsel."
+      "Sixth, the individuals or couples take their complete estate plan and codify it into legally binding documents with their legal counsel."
   },
   {
     step: 7,
@@ -218,9 +218,9 @@ export const TESTIMONIALS_DATA: Testimonial[] = [
 
 export const DIFFERENCE_POINTS = [
   {
-    title: "We have no hidden agenda",
+    title: "Our Heart Is in Helping Others",
     description:
-      "We like to help people and non-profits out and we have found walking people through their estate plans a very rewarding job."
+      "Our purpose is simple - to serve individuals, families, and nonprofit organizations. We have no hidden agenda, and the decisions you make are always yours. We truly enjoy what we do and find it extremely rewarding to help families complete their estate plans, knowing we have made a positive difference in their lives and potentially in the lives of others for generations to come."
   },
   {
     title: "We are a 3rd party independent guide",
@@ -238,9 +238,9 @@ export const DIFFERENCE_POINTS = [
       "There are no 'minimum requirements' with us. Whether you are 18 or 81, wealthy or just getting by, everyone deserves a personalized plan."
   },
   {
-    title: "We make suggestions and not recommendations",
+    title: "We Provide Guidance, Not Direction",
     description:
-      "Think of us as a wise advisor, not a strong arm who is going to tell you what you need to do. You stay in 100% control of your estate and legacy."
+      "Our role is to educate you, help you understand your options, and offer suggestions you may not have considered. We are not here to tell you what to do or influence your decisions. It is your family, your estate, and your legacy. You remain in complete control of every decision you make throughout the process."
   }
 ];
 
@@ -248,27 +248,27 @@ export const FAQS_DATA = [
   {
     question: "What is Estate Planning?",
     answer:
-      "Estate Planning is simply writing down answers to important decisions regarding end-of-life issues. It normally includes preparing a will and covers what happens to your estate, gift planning, guardianship desires if you are currently a parent or guardian of minors, and other important decisions. When you are done, you will have all the information together for the decisions you have made in one place ready to be finalized by a lawyer into legally binding documents."
+      "Estate planning is really about making important decisions today to take care of the people you love tomorrow. It involves deciding who will receive your assets, who will make financial and healthcare decisions on your behalf if you are unable to, who will care for your minor children, and whether you would like to leave a gift to the organizations that are important to you. Once you are comfortable with the decisions you have made, your estate plan is ready for an attorney to prepare and finalize your legally binding documents."
   },
   {
     question: "How Does the Estate Planning Process Work?",
     answer:
-      "Every donor will go through a two-step process to become attorney ready. You will still want to meet with an attorney to finalize your will and estate plan (and we can recommend one for you too). We have two appointments with you that will be approximately 60-90 minutes in length. It is important to note that each meeting will be completely confidential. We will also make any necessary follow up phone calls or emails to ensure you are ready for each step of the way."
+      "Every donor will go through a two-step process to become attorney ready. You will still want to meet with an attorney to finalize your estate plan (and we can share suggestions of qualified attorneys for you). We have two appointments with you that will be approximately 60-90 minutes in length. It is important to note that each meeting will be completely confidential. We will also make any necessary follow up phone calls or emails to ensure you are ready for each step of the way."
   },
   {
     question: "Why is the service completely free for donors?",
     answer:
-      "We get paid by sponsoring agencies (normally the nonprofit foundation or church who told you about this opportunity). We have nothing to buy or sell; our sole focus is guiding you through the estate plan. Sponsoring agencies hire us because most people like to support nonprofits during their lifetime, but never make a will. This service is a gift from the organization to thank donors."
+      "We get paid by sponsoring agencies (normally the nonprofit foundation who told you about this opportunity). We have nothing to buy or sell; our sole focus is guiding you through your estate plan. Sponsoring agencies partner with us because most people like to support nonprofits during their lifetime, but never complete an estate plan. This service is a gift from the organization to thank donors."
   },
   {
     question: "Is my personal and financial information kept confidential?",
     answer:
-      "Yes, completely. The information gathered and presented is kept strictly confidential between your Estate Coach and you. Potential gifts will only be shared with the organization if the donor explicitly signs a Permission Form desiring to share that decision."
+      "Everything we discuss with you is confidential. Your personal and financial information will not be shared with anyone, including the sponsoring organization, without your permission."
   },
   {
-    question: "What is the 20x Guarantee for Organizations?",
+    question: "What Potential Return Can Organizations Expect?",
     answer:
-      "We are so sure estate planning works, we guarantee your non-profit or foundation will get at least 20 times your investment promised back to you from the estates we plan for your supporters. In practice, 50 times or more of the investment is commonly promised in the completed estate plans."
+      "Our experience has demonstrated that organizations can see 20 times their investment in documented future estate gift intentions, with some experiencing 50 times their investment or more, without adding staff or interfering with current fundraising efforts."
   }
 ];
 

@@ -262,3 +262,26 @@ Status: Resolved
 
 ### 2. Redeployment Action
 - In the Vercel dashboard, click "Redeploy" or push any new commit to trigger the build on the latest main branch containing the complete Next.js application.
+
+---
+
+## Version 1.4.0 - Client Dec 3 Feedback Implementation (Copy, Tabs, Compliance & Photo)
+
+Date: 2026-12-04
+Status: Completed and Verified
+
+### 1. Input & Objectives
+- Incorporate Craig Mellendorf's Dec 3, 2026 (8:25 PM) prototype review feedback on `https://sfcestatecoaching.vercel.app/`:
+  1. Home page: updated hero copy, stats (`1,700+` estate plans, `650+` organizations helped, `$220M+` in planned gifts), remove `20x investment guarantee`, replace `will`/`trust` with `estate plan`, remove `church` references.
+  2. Rename `Help for Individuals` tab to `For Individuals or Families`, use `assist` instead of `help` where specified, update copy & Benefit #4, use `share suggestions of qualified attorneys for you` instead of `recommend`.
+  3. Rename `Help for Organizations` tab to `For Non-Profit Organizations`, update intro, remove `average planned gift impact`, use `70% of families do not have a will`, add `Creating a Culture of Legacy` and `The Potential Return on Your Investment` (without `guarantee`).
+  4. Update `SFC Difference` headings to `Our Heart Is in Helping Others` and `We Provide Guidance, Not Direction`.
+  5. Update `About SFC Estate Coaching` and `Owner & CEO` with Craig's new headshot (`public/assets/craig_mellendorf_new.jpg`), `Founder's Welcome`, `Our Guiding Compass` (with Micah 6:8), and full updated CEO biography.
+
+### 2. Execution Plan
+- Task 1: Save `public/assets/craig_mellendorf_new.jpg` and log `Version 1.4.0` in `README.md`.
+- Task 2: Update `src/data/siteData.ts`.
+- Task 3: Update `src/app/page.tsx` and `src/app/sfc-difference/page.tsx`.
+- Task 4: Update `src/app/help-for-individuals/page.tsx` and `src/app/help-for-organizations/page.tsx`.
+- Task 5: Update `src/app/about-sfc-estate/page.tsx` and `src/app/team/page.tsx`.
+- Task 6: Verify `npm run build` passes with zero errors and zero typographic dashes.
